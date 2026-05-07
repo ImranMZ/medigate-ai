@@ -1,0 +1,19 @@
+# Edge Requirements
+
+# Core
+opencv-python==4.8.1.78
+numpy==1.24.4
+Pillow==10.1.0
+requests==2.31.0
+
+# AI / ML
+torch==2.1.0
+torchvision==0.16.0
+ultralytics==8.0.200
+mediapipe==0.10.9
+
+# Display & Audio
+pyttsx3==2.90
+
+# Utilities
+python-dotenv==1.0.0

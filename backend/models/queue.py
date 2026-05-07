@@ -1,0 +1,4 @@
+﻿# Queue model.
+
+# TODO: Implement
+

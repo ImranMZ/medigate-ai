@@ -1,0 +1,26 @@
+# Backend Requirements
+
+# Web Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+websockets==12.0
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.0
+# psycopg2-binary==2.9.9  # Uncomment for PostgreSQL
+aiosqlite==0.19.0
+
+# Auth
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.1.2
+
+# Notifications
+python-telegram-bot==20.7
+requests==2.31.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.2

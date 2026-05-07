@@ -1,0 +1,4 @@
+﻿# Patient model.
+
+# TODO: Implement
+

@@ -1,0 +1,4 @@
+﻿# Alert model.
+
+# TODO: Implement
+
